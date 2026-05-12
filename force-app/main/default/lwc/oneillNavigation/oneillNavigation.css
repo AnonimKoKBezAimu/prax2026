@@ -1,0 +1,6 @@
+@import "c/oneillCSS";
+
+.test{
+    background-color: firebrick;
+    font-size: var(--oneill-text-font-size-16px);
+}

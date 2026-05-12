@@ -1,0 +1,16 @@
+:host{
+    --oneill-text-font-size-4px: 4px;
+    --oneill-text-font-size-8px: 8px;
+    --oneill-text-font-size-12px: 12px;
+    --oneill-text-font-size-16px: 16px;
+
+    --oneill-padding-4px: 4px;
+    --oneill-padding-8px: 8px;
+    --oneill-padding-12px: 12px;
+    --oneill-padding-16px: 16px;
+
+    --oneill-margin-4px: 4px;
+    --oneill-margin-8px: 8px;
+    --oneill-margin-12px: 12px;
+    --oneill-margin-16px: 16px;
+}
