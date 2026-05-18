@@ -1,0 +1,10 @@
+.nav-icons{
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+img {
+    width: 25px;
+    height: auto; /* Keeps the original aspect ratio */
+}
