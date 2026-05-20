@@ -1,7 +1,21 @@
 <template>
-    <div class="nav-links">
+    <div class="desktop-nav">
         <a href="#">MUŽI</a>
         <a href="#">ŽENY</a>
         <a href="#">DETI</a>
+    </div>
+
+    <div class="mobile-nav">
+        <button class="hamburger-button" onclick={toggleMenu}>
+           ☰
+        </button>
+
+        <template if:true={isMenuOpen}>
+            <div class="mobile-dropdown">
+                <a href="#">MUŽI</a>
+                <a href="#">ŽENY</a>
+                <a href="#">DETI</a>
+            </div>
+        </template>
     </div>
 </template>

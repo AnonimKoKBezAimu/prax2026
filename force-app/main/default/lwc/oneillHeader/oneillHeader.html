@@ -1,10 +1,16 @@
 <template>
 
     <header class="shop-header">
-        <img src={oneill_logo}>
+        <template if:false={isMenuOpen}>
+            <img src={oneill_logo}>
+            <c-oneill-navigation></c-oneill-navigation>
+            <c-oneill-navigation-icons></c-oneill-navigation-icons>
+        </template>
 
-        <c-oneill-navigation></c-oneill-navigation>
-
-        <c-oneill-navigation-icons></c-oneill-navigation-icons>
+        <template if:true={isMenuOpen}>
+            <c-oneill-navigation></c-oneill-navigation>
+            <img src={oneill_logo}>
+            <c-oneill-navigation-icons></c-oneill-navigation-icons>
+        </template>
     </header>
 </template>

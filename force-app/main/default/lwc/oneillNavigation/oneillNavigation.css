@@ -1,12 +1,12 @@
 @import "c/oneillCSS";
 
-.nav-links {
+.desktop-nav {
     display: flex;
     gap: 15px;
     white-space: nowrap;
 }
 
-.nav-links a {
+.desktop-nav a {
     text-decoration: none;
     color: #000;
     font-weight: bold;
@@ -17,6 +17,29 @@
     transition: background-color 0.2s ease;
 }
 
-.nav-links a:hover{
+.desktop-nav a:hover{
     background-color: #e9e9e9;
+}
+
+.mobile-nav {
+    display: none; /* Hide hamburger on desktop by default */
+}
+
+@media (max-width: 767px) {
+    .desktop-nav {
+        display: none; /* Hide desktop links on mobile */
+    }
+
+    .mobile-nav {
+        display: block; /* Show hamburger on mobile */
+    }
+
+    .mobile-dropdown {
+        display: flex;
+        flex-direction: column;
+        background-color: #f4f4f4;
+        position: absolute;
+        width: 100%;
+        left: 0;
+    }
 }
